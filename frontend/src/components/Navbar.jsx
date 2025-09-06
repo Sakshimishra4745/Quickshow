@@ -10,19 +10,79 @@ const Navbar = () => {
   const { openSignIn } = useClerk();
 
   return (
-    <div className='fixed top-0 left-0 z-50 w-full flex items-center justify-between px-6 md:px-16 lg:px-36 py-5'>
+    <div className='  left-0  w-full flex items-center justify-between px-6 md:px-16 lg:px-36 py5 sticky top-0 z-50 bg-black text-white shadow-md'>
       <Link to='/' className='max-md:flex-1'>
-        <img src={assets.logo} alt="" className='w-36 h-auto' />
+        <img src={assets.logo} alt="" className='w-36 h-auto'/>
       </Link>
 
-      <div className={`max-md:absolute max-md:top-0 max-md:left-0 max-md:font-medium max-md:text-lg z-50 flex flex-col md:flex-row items-center max-md:justify-center gap-8 min-md:px-8 py-3 max-md:h-screen min-md:rounded-full backdrop-blur bg-black/70 md:bg-white/10 md:border border-gray-300/20 overflow-hidden transition-[width] duration-300 ${isOpen ? 'max-md:w-full' : 'max-md:w-0'}`}>
-        <XIcon className='md:hidden absolute top-6 right-6 w-6 h-6 cursor-pointer' onClick={() => setIsOpen(false)} />
-        <Link onClick={() => { scrollTo(0, 0); setIsOpen(false) }} to='/'>Home</Link>
-        <Link onClick={() => { scrollTo(0, 0); setIsOpen(false) }} to='/movies'>Movies</Link>
-        <Link onClick={() => { scrollTo(0, 0); setIsOpen(false) }} to='/'>Theaters</Link>
-        <Link onClick={() => { scrollTo(0, 0); setIsOpen(false) }} to='/'>Releases</Link>
-        <Link onClick={() => { scrollTo(0, 0); setIsOpen(false) }} to='/avourite'>Favourite</Link>
-      </div>
+     <div
+  className={`max-md:fixed max-md:inset-0 max-md:font-medium max-md:text-lg 
+  z-50 flex flex-col md:flex-row items-center 
+  max-md:justify-center gap-8 px-6 md:px-12 py-6 
+  max-md:h-screen
+  backdrop-blur-lg bg-black/70 md:bg-white/10  border-gray-300/20 
+  shadow-xl overflow-hidden transition-[width] duration-300
+  ${isOpen ? 'max-md:w-full' : 'max-md:w-0'}`}
+>
+
+  <XIcon
+    className="md:hidden absolute top-6 right-6 w-7 h-7 cursor-pointer hover:rotate-90 transition duration-300"
+    onClick={() => setIsOpen(false)}
+  />
+
+  {/* Nav Links */}
+  <Link
+    className="relative text-white md:text-gray-200 hover:text-orange-400 transition duration-300 after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:transition-all after:duration-300"
+    onClick={() => {
+      scrollTo(0, 0);
+      setIsOpen(false);
+    }}
+    to="/"
+  >
+    Home
+  </Link>
+  <Link
+    className="relative text-white md:text-gray-200 hover:text-orange-400 transition duration-300 after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:transition-all after:duration-300"
+    onClick={() => {
+      scrollTo(0, 0);
+      setIsOpen(false);
+    }}
+    to="/movies"
+  >
+    Movies
+  </Link>
+  <Link
+    className="relative text-white md:text-gray-200 hover:text-orange-400 transition duration-300 after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:transition-all after:duration-300"
+    onClick={() => {
+      scrollTo(0, 0);
+      setIsOpen(false);
+    }}
+    to="/"
+  >
+    Theaters
+  </Link>
+  <Link
+    className="relative text-white md:text-gray-200 hover:text-orange-400 transition duration-300 after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:transition-all after:duration-300"
+    onClick={() => {
+      scrollTo(0, 0);
+      setIsOpen(false);
+    }}
+    to="/"
+  >
+    Releases
+  </Link>
+  <Link
+    className="relative text-white md:text-gray-200 hover:text-orange-400 transition duration-300 after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:transition-all after:duration-300"
+    onClick={() => {
+      scrollTo(0, 0);
+      setIsOpen(false);
+    }}
+    to="/favourite"
+  >
+    Favourite
+  </Link>
+</div>
+
 
       <div className='flex items-center gap-8'>
         <SearchIcon className='max-md:hidden w-6 h-6 cursor-pointer' />
