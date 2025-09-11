@@ -18,7 +18,6 @@ const getMyBookings = async()=>{
 useEffect(() => {
  
 getMyBookings ();
-
 }, [])
 
 
