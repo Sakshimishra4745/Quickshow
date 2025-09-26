@@ -34,7 +34,7 @@ const AdminSidebar = () => {
             end
             className={({ isActive }) =>
               `relative flex items-center max-md:justify-center gap-2 w-full py-2.5 min-md:pl-10 first:mt-6 text-gray-400 ${
-                isActive && 'bg-primary text-primary group'
+                isActive && 'bg-primary '
               }`
             }
           >
@@ -44,7 +44,7 @@ const AdminSidebar = () => {
                 <p className="max-md:hidden">{link.name}</p>
                 <span
                   className={`first-letter:w-1.5 h-10 rounded-l right-0 absolute ${
-                    isActive && 'bg-red-500'
+                    isActive && 'bg-primary'
                   }`}
                 />
               </>
